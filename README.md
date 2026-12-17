@@ -1,29 +1,43 @@
-# A Cooking Dad 3D
+<p align="center"><img src="media/kettle.svg" width="72" alt=""></p>
 
-Cùng Bố và Mẹ lên bè đi tìm nguyên liệu, nấu một bữa trên đảo và chơi với đàn khỉ ở Vịnh Chuối Cong.
+<h1 align="center">A Cooking Dad 3D</h1>
+<p align="center"><strong>Dev Log 10 · Vịnh Chuối Cong</strong><br>Chèo bè, hái chuối và nấu một bữa bên bờ suối cùng cả nhà.</p>
 
-**[Tải game cho Windows 64-bit · ZIP, 66 MB](https://github.com/usingbot/a-cooking-dad-releases/releases/download/devlog-10.0/A-Cooking-Dad-Dev10-Windows-x64.zip)** · [Trang phát hành](https://github.com/usingbot/a-cooking-dad-releases/releases/latest)
+<p align="center"><strong><a href="https://github.com/usingbot/a-cooking-dad-releases/releases/download/devlog-10.0/A-Cooking-Dad-Dev10-Windows-x64.zip">⬇ Tải game cho Windows 64-bit · 66 MB</a></strong><br><a href="https://usingbot.github.io/a-cooking-dad-releases/">Trang chủ</a> · <a href="https://usingbot.github.io/a-cooking-dad-releases/#phim">Xem 3 phim gameplay</a> · <a href="https://github.com/usingbot/a-cooking-dad-releases/releases/latest">Bản phát hành</a></p>
 
-![Hai lối vào game, Đảo Dừa và Vịnh Chuối Cong](menu.png)
+[![Bố và Mẹ bên quầy bếp ở Đảo Dừa](media/dao-dua.webp)](https://usingbot.github.io/a-cooking-dad-releases/)
 
 ## Chơi ngay
 
-1. Tải tệp **A-Cooking-Dad-Dev10-Windows-x64.zip** và chọn **Extract All** để giải nén.
-2. Mở **A Cooking Dad.exe**. Game chơi ngoại tuyến, không cần cài Godot.
-3. Chọn **1** để bắt đầu trên Đảo Dừa hoặc **2** để tới thẳng Vịnh Chuối Cong. Hai hành trình có mốc lưu riêng.
+1. [Tải bản Windows-x64](https://github.com/usingbot/a-cooking-dad-releases/releases/download/devlog-10.0/A-Cooking-Dad-Dev10-Windows-x64.zip), nhấp chuột phải vào ZIP rồi chọn **Extract All** để giải nén.
+2. Mở **A Cooking Dad.exe**. Game có tiếng Việt, chơi ngoại tuyến và không cần cài Godot.
+3. Chọn một trong hai hành trình. Mỗi hành trình có mốc lưu riêng.
 
-Ở Vịnh Chuối Cong, nhặt quả chuối Mít mang ra bến. Men theo suối qua cầu guồng nước, tìm chiếc rổ ở Sân khỉ rồi chọn **T** để tập. Nếu thích nghe Ốp hát, thử gõ ba bông sen cạnh thác trước khi nhấn **O** ở sân.
-
-| Thao tác | Phím |
+| 1 · Hành trình chính | 2 · Vịnh Chuối Cong |
 | --- | --- |
-| Đi bộ · mở hải đồ | WASD · G |
-| Di chuyển rổ | Rê chuột hoặc A / D |
-| Hứng chuối · tập · chuyền theo đom đóm · chở Ốp | Enter · T · N · O |
-| Chuyển nhịp ở Sân khỉ | Tab |
-| Lưu khi đã về bờ · mở mốc | F6 · F9 |
+| Bắt đầu ở Đảo Dừa, cùng gia đình đi bè tìm nguyên liệu và khám phá quần đảo. | Đến thẳng Đảo Rừng, nhặt chuối Mít mang ra bến rồi men theo suối tới chiếc rổ ở Sân khỉ. |
 
-![Cầu gỗ và guồng nước ở bến](cau.png)
+## Ba việc nên thử ở Vịnh Chuối Cong
 
-Hướng dẫn nấu ăn và khám phá nằm trong **HUONG DAN.txt**. Dữ liệu lưu trên máy tại `%APPDATA%\A Cooking Dad`.
+| [Bếp lá](https://usingbot.github.io/a-cooking-dad-releases/#phim) | [Sân khỉ](https://usingbot.github.io/a-cooking-dad-releases/#phim) | [Bờ suối](https://usingbot.github.io/a-cooking-dad-releases/#phim) |
+| :--- | :--- | :--- |
+| ![Chuối nướng](media/bep.webp) | ![Chở Ốp qua ba lá sen](media/cho-op.webp) | ![Guồng nước](media/guong.webp) |
+| Gói chuối trong lá, trở bằng kẹp tre rồi rắc ca cao. | Gõ ba nốt cạnh thác. Nhấn **O** ở sân để chở Ốp theo bài vừa gõ. | Ngồi trên cầu nghe guồng nước rồi đi tìm đàn vịt con. |
 
-Bản Windows này chưa ký số. Tệp SHA-256 đi kèm ở [trang phát hành](https://github.com/usingbot/a-cooking-dad-releases/releases/tag/devlog-10.0). Mục **Source code** do GitHub tạo chỉ chứa trang giới thiệu và ảnh. Hãy tải ZIP có chữ **Windows-x64** để chơi.
+<details>
+<summary><strong>Phím điều khiển và cách lưu</strong></summary>
+
+| Phím | Thao tác |
+| --- | --- |
+| WASD · G | Đi bộ · Mở hải đồ |
+| Rê chuột hoặc A / D | Di chuyển rổ |
+| Enter · T | Hứng chuối · Tập không tính giờ |
+| N · O | Chuyền theo đom đóm · Chở Ốp |
+| Tab | Đổi nhịp 100% / 70% ở Sân khỉ |
+| F6 · F9 | Lưu khi đã về bờ · Mở các mốc đã lưu |
+
+Hướng dẫn chi tiết có trong **HUONG DAN.txt**. Game lưu trên máy tại `%APPDATA%\A Cooking Dad`.
+
+</details>
+
+Bản Windows chưa ký số. [Mã kiểm tra SHA-256](https://github.com/usingbot/a-cooking-dad-releases/releases/download/devlog-10.0/A-Cooking-Dad-Dev10-Windows-x64.zip.sha256) đi kèm bản phát hành. Để chơi, hãy tải ZIP có chữ **Windows-x64**. Tệp **Source code** do GitHub tạo chỉ chứa trang giới thiệu và tư liệu gameplay.
